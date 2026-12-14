@@ -1,0 +1,16 @@
+{
+  "name": "9. Sınıf Matematik Portalı",
+  "short_name": "Matematik 9",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#38bdf8",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
+
